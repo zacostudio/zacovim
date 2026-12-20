@@ -1,9 +1,8 @@
-Licences of the runtime files built into zvim
+Licences of the files in nvim-runtime/
 
-The runtime files (filetype plugins, indent, syntax, colour schemes and the
-files they load) are unmodified copies of the files of other projects.
-runtime/ftplugin/help.lua is zvim's own and is based on the original file of
-that name.
+The files are unmodified copies from Neovim (nvim-runtime/VERSION names the
+release). scripts/sync-nvim-runtime.py refreshes them. runtime/ftplugin/help.lua
+is zvim's own and is based on Neovim's file of that name.
 
 A file that names no licence is covered by LICENSE-third-party.txt: the Apache
 License 2.0 and the Vim licence. Both texts are in that file. These files name
@@ -61,7 +60,7 @@ Public domain
 Free to use, change and distribute with its notice
   syntax/doxygen.vim                       Copyright 2004-2020 Michael Geddes
 
-Not included, as the original files of these names are under the GPL or ask for
+Not included, as Neovim's files of these names are under the GPL or ask for
 changes to be sent in: syntax/asciidoc.vim, syntax/initng.vim, syntax/poke.vim,
 syntax/lace.vim
 
