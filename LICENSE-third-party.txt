@@ -1,9 +1,10 @@
+Parts of zvim come from other projects. They are licensed under the terms of
+the Apache 2.0 license, except for parts that were contributed under the Vim
+license (see below).
+
 Copyright Neovim contributors. All rights reserved.
 
-Neovim is licensed under the terms of the Apache 2.0 license, except for
-parts of Neovim that were contributed under the Vim license (see below).
-
-Neovim's license follows:
+The Apache 2.0 license follows:
 
 ====
                                  Apache License
@@ -183,28 +184,12 @@ Neovim's license follows:
 
 ====
 
-The above license applies to all parts of Neovim except (1) parts that were
-contributed under the Vim license and (2) externally maintained libraries.
-
-The externally maintained libraries used by Neovim are:
-
-  - Klib: a Generic Library in C. MIT/X11 license.
-  - Lua: MIT license
-  - LuaJIT: a Just-In-Time Compiler for Lua. Copyright Mike Pall. MIT license.
-  - Luv: Apache 2.0 license
-  - libmpack: MIT license
-  - libtermkey: MIT license
-  - libuv. Copyright Joyent, Inc. and other Node contributors. Node.js license.
-  - libvterm: MIT license
-  - lua-cjson: MIT license
-  - lua-compat: MIT license
-  - tree-sitter: MIT license
-  - unibilium: LGPL v3
-  - xdiff: LGPL v2
+The above license applies to all of those parts except the parts that were
+contributed under the Vim license.
 
 ====
 
-Any parts of Neovim that were contributed under the Vim license are licensed
+Any parts that were contributed under the Vim license are licensed
 under the Vim license unless the copyright holder gave permission to license
 those contributions under the Apache 2.0 license.
 
