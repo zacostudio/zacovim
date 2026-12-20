@@ -1,0 +1,114 @@
+Licences of the files in nvim-runtime/
+
+The files are unmodified copies from Neovim (nvim-runtime/VERSION names the
+release). scripts/sync-nvim-runtime.py refreshes them. runtime/ftplugin/help.lua
+is zvim's own and is based on Neovim's file of that name.
+
+A file that names no licence is covered by LICENSE-neovim.txt: the Apache
+License 2.0 and the Vim licence. Both texts are in that file. These files name
+another licence, or add a copyright holder:
+
+Apache License 2.0 (text in LICENSE-neovim.txt)
+  ftplugin/swift.vim, ftplugin/swiftgyb.vim
+      Copyright (c) 2014 - 2020 Apple Inc. and the Swift project authors
+      With Runtime Library Exception, see https://swift.org/LICENSE.txt
+  syntax/swift.vim, syntax/swiftgyb.vim, syntax/sil.vim   the same
+  syntax/thrift.vim                        notice in the file
+  ftplugin/gitrevlist.vim
+      Fionn Fitzmaurice (also under the Vim licence)
+
+MIT (text below)
+  ftplugin/corn.vim                        Jake Stanger
+  ftplugin/jsonc.vim                       Izhak Jakov, Kevin Locke (vim-jsonc)
+  ftplugin/nu.vim, indent/nu.vim           El Kasztano
+  ftplugin/graphql.vim, indent/graphql.vim Jon Parise
+  ftplugin/wat.vim, indent/wat.vim         rhysd
+  ftplugin/rust.vim, indent/rust.vim, autoload/rust.vim,
+  autoload/rustfmt.vim, autoload/rust/*.vim,
+  compiler/cargo.vim, compiler/rustc.vim   The Rust Project Developers (also Apache-2.0)
+  ftplugin/requirements.vim, compiler/pip_compile.vim   text in the file
+  indent/handlebars.vim                    text in the file
+  syntax/bitbake.vim                       Chris Larson, Ricardo Salveti
+  syntax/cf.vim                            Ernst M. van der Linden
+  syntax/graphql.vim                       Jon Parise
+  syntax/handlebars.vim, syntax/requirements.vim        text in the files
+  syntax/jsonc.vim                         Izhak Jakov, Kevin Locke (vim-jsonc)
+  syntax/nix.vim                           see the file
+  syntax/nu.vim                            El Kasztano
+  syntax/rust.vim                          The Rust Project Developers (also Apache-2.0)
+  syntax/wat.vim                           rhysd
+
+BSD 3-Clause (text below)
+  indent/elm.vim                           Copyright: Joseph Hager
+  indent/cmake.vim                         Copyright 2000-2026 Kitware, Inc. and Contributors
+  syntax/cmake.vim                         the same
+  syntax/elm.vim                           Copyright: Joseph Hager
+  syntax/proto.vim                         Copyright 2008 Google Inc., text in the file
+  syntax/go.vim                            Copyright 2009 The Go Authors
+  syntax/dockerfile.vim, syntax/tpp.vim    "BSD", see the files
+
+BSD 2-Clause
+  syntax/tmux.vim                          see the file
+
+ISC
+  indent/hcl.vim, autoload/hcl.vim         text in the files
+  syntax/hcl.vim, syntax/terraform.vim     text in the files
+
+Public domain
+  ftplugin/ocaml.vim
+
+Free to use, change and distribute with its notice
+  syntax/doxygen.vim                       Copyright 2004-2020 Michael Geddes
+
+Not included, as Neovim's files of these names are under the GPL or ask for
+changes to be sent in: syntax/asciidoc.vim, syntax/initng.vim, syntax/poke.vim,
+syntax/lace.vim
+
+====
+The MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+====
+BSD 3-Clause License
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its contributors
+  may be used to endorse or promote products derived from this software
+  without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
