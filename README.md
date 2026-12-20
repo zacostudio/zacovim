@@ -17,4 +17,4 @@ Packages for Rocky Linux 9 and 10, Debian, Ubuntu and Windows are attached to ea
 
 ## Licences
 
-zvim includes runtime files from Neovim. Their licences are in `LICENSE-third-party.txt` and `LICENSE-runtime.txt`, and inside every package.
+zvim includes runtime files from Neovim. Their licences are in `LICENSE-neovim.txt` and `LICENSE-runtime.txt`, and inside every package.
